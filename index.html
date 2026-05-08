@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PromptForge AI — 7-Day Generative AI & Prompt Engineering Course</title>
+  <meta name="description" content="Master Generative AI and Prompt Engineering in 7 days. 1.5 hours daily. Hands-on labs, expert notes, capstone project. Join 2,400+ AI practitioners.">
+  <meta property="og:title" content="PromptForge AI">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fira+Code:wght@400;500&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- SECTION 3: NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <svg class="hex-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="var(--color-primary-light)" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M13 7L9 13H14L11 19" stroke="var(--color-accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="wordmark">PromptForge</span>
+      </div>
+      <div class="nav-links">
+        <a href="#hero" class="active">Home</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#tools">Tools</a>
+        <a href="#faq">FAQ</a>
+        <a href="#enroll">Enroll</a>
+      </div>
+      <div class="nav-right">
+        <a href="#enroll" class="btn-primary pill">Enroll Now</a>
+        <button class="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU OVERLAY -->
+  <div class="mobile-menu">
+    <a href="#hero">Home</a>
+    <a href="#curriculum">Curriculum</a>
+    <a href="#tools">Tools</a>
+    <a href="#faq">FAQ</a>
+    <a href="#enroll">Enroll</a>
+  </div>
+
+  <!-- SECTION 4: HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+    </div>
+    
+    <div class="hero-content fade-up">
+      <div class="badge delay-0">✦ Now Enrolling — Cohort 4</div>
+      <h1 class="delay-100">
+        Master Generative AI <br>
+        & Prompt Engineering <br>
+        <span class="highlight">in 7 Days.</span>
+      </h1>
+      <div class="typewriter-container delay-300">
+        <span id="typewriter-text"></span><span class="cursor">_</span>
+      </div>
+      <p class="subheadline delay-400">
+        A no-fluff, hands-on intensive course. 1.5 hours daily × 7 days.
+        From LLM fundamentals to building production AI workflows.
+      </p>
+      <div class="cta-group delay-500">
+        <a href="#curriculum" class="btn-primary">Start Learning Free</a>
+        <a href="#curriculum" class="btn-secondary">View Full Curriculum ↓</a>
+      </div>
+      
+      <div class="hero-visual delay-600">
+        <div class="terminal">
+          <div class="terminal-header">
+            <div class="dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="terminal-title">promptforge ~ $</div>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <!-- Animated terminal lines injected by JS -->
+          </div>
+        </div>
+        <div class="floating-badge badge-1">GPT-4o</div>
+        <div class="floating-badge badge-2">Claude</div>
+        <div class="floating-badge badge-3">Gemini</div>
+        <div class="floating-badge badge-4">LLaMA</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: COURSE STATS BAR -->
+  <section id="stats" class="stats-bar scroll-anim">
+    <div class="stat-item">
+      <div class="stat-num" data-target="7">0</div>
+      <div class="stat-label">Days Intensive</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" data-target="1.5">0</div>
+      <div class="stat-label">Hrs/Day Daily</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" data-target="40">0</div>
+      <div class="stat-label">Topics Covered</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num" data-target="2400">0</div>
+      <div class="stat-label">Alumni Worldwide</div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: WHAT YOU WILL LEARN -->
+  <section id="what-you-will-learn" class="skills scroll-anim">
+    <div class="section-header">
+      <div class="eyebrow">THE CURRICULUM</div>
+      <h2>Everything you need to go from curious to capable</h2>
+      <p>Structured, progressive, and built for real-world application.</p>
+    </div>
+    <div class="skills-grid">
+      <!-- 8 Skill Cards -->
+      <div class="skill-card">
+        <div class="skill-icon">🧠</div>
+        <h3>LLM Fundamentals</h3>
+        <p>Understand how GPT, Claude, and Gemini actually work under the hood.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">✍️</div>
+        <h3>Prompt Architecture</h3>
+        <p>Master the anatomy of perfect prompts — Instruction, Context, Format.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">⛓️</div>
+        <h3>Advanced Techniques</h3>
+        <p>CoT, Tree of Thought, ReAct, Self-Consistency and prompt chaining.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🛠️</div>
+        <h3>Real-World Applications</h3>
+        <p>Apply AI to coding, content, research, data analysis, and automation.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🗄️</div>
+        <h3>RAG & Embeddings</h3>
+        <p>Build AI that reads your documents using vector databases.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🔒</div>
+        <h3>AI Safety & Ethics</h3>
+        <p>Understand hallucinations, bias, red-teaming, and responsible AI.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">📊</div>
+        <h3>Prompt Evaluation</h3>
+        <p>Build systematic eval suites. Measure and improve prompt quality.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">🚀</div>
+        <h3>Capstone Project</h3>
+        <p>Ship a real AI-powered tool from scratch in the final session.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: 7-DAY CURRICULUM -->
+  <section id="curriculum" class="curriculum scroll-anim">
+    <div class="section-header">
+      <div class="eyebrow">7-DAY ROADMAP</div>
+      <h2>Your complete learning journey</h2>
+      <p>Every day is a complete, self-contained module with theory, techniques, hands-on lab, and instructor notes.</p>
+    </div>
+    
+    <div class="timeline">
+      <div class="timeline-line"></div>
+      
+      <!-- Day 1 -->
+      <!-- To add video for Day 1: set data-video-url="YOUR_URL_HERE" Supports: YouTube links or direct .mp4 paths -->
+      <div class="day-card" data-day="1" data-color="#534AB7" data-video-url="">
+        <div class="day-header">
+          <div class="day-number">1</div>
+          <div class="day-info">
+            <h3>Foundations of AI & Generative Models</h3>
+            <p>Understanding how LLMs work from first principles</p>
+            <div class="tags">
+              <span>Beginner</span><span>Theory</span><span>LLMs</span>
+            </div>
+          </div>
+          <div class="day-meta">
+            <span class="timing-badge">90 min</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="day-content">
+          <div class="timing-breakdown">
+            <div><strong>30 min</strong><br>Theory</div>
+            <div><strong>45 min</strong><br>Deep Dive</div>
+            <div><strong>15 min</strong><br>Lab/Q&A</div>
+          </div>
+          
+          <h4>TOPICS COVERED</h4>
+          <ol class="topics-list">
+            <li>What is Artificial Intelligence? — ML vs DL vs Generative AI family tree</li>
+            <li>What is a Large Language Model (LLM)? — tokens, parameters, weights explained</li>
+            <li>How Transformers work — the attention mechanism in plain English</li>
+            <li>Pre-training vs Fine-tuning vs RLHF — how GPT/Claude/Gemini are built</li>
+            <li>The AI landscape in 2024 — GPT-4o, Claude 3.5, Gemini, LLaMA, Mistral overview</li>
+            <li>Temperature, Top-P, Top-K — what these settings actually do to model output</li>
+          </ol>
+          
+          <div class="video-container-wrapper"></div>
+          
+          <div class="instructor-notes">
+            <div class="notes-label">📝 Instructor Notes</div>
+            <div class="notes-body">
+<p>**KEY CONCEPT — TOKENS:**<br>
+LLMs don't read words — they read chunks called "tokens." The word "Generative" is approximately 3 tokens. "ChatGPT" is 2 tokens. A single emoji can be 3 tokens.
+Understanding tokens is crucial because:<br>
+• Pricing is per token (input + output)<br>
+• Context windows are measured in tokens (GPT-4: 128K tokens ≈ 300 pages)<br>
+• Model behavior changes at token limits</p>
+
+<p>**THE TRANSFORMER INSIGHT (simplified):**<br>
+Transformers process every word by asking every other word: "How relevant are you to me right now?" This is the "attention" mechanism.<br>
+Example: In "The bank by the river was steep", the word "bank" needs to attend to "river" to resolve its meaning. A transformer does this in parallel for all word pairs simultaneously — that's why it's so fast and powerful.</p>
+
+<p>**THE THREE STAGES OF BUILDING AN LLM:**<br>
+Stage 1 — Pre-training: Feed the model trillions of tokens from the internet. It learns to predict the next token. This is where "intelligence" comes from.<br>
+Stage 2 — Fine-tuning (SFT): Train on curated Q&A pairs. Teaches format/style.<br>
+Stage 3 — RLHF: Human raters score outputs. Model learns human preferences.</p>
+
+<p>**TEMPERATURE GUIDE:**<br>
+  <code>0.0 → Deterministic. Same input = same output. Use for: factual Q&A, code.</code><br>
+  <code>0.3 → Slightly creative. Use for: structured writing, analysis.</code><br>
+  <code>0.7 → Creative but coherent. Use for: blog posts, brainstorming.</code><br>
+  <code>1.0 → Wild and varied. Use for: fiction, ideation, humor.</code><br>
+  <code>>1.0 → Often incoherent. Rarely useful.</code></p>
+
+<p>**REMEMBER:** LLMs are next-token predictors. They don't "think" or "know" — they compute the statistically most likely continuation. This is both their power (scale) and their limitation (hallucination).</p>
+            </div>
+          </div>
+          
+          <div class="lab-activity">
+            <div class="lab-label">🧪 Hands-On Lab</div>
+            <p>Sign up for Claude.ai and OpenAI Playground (free tiers). Run your first 5 prompts. Experiment: ask the same question at temperature 0 vs temperature 1. Observe and document the differences. What stays the same? What changes? Post your most surprising result in the cohort Slack.</p>
+            <span class="est-time">Estimated time: 20 minutes</span>
+          </div>
+          
+          <button class="download-pdf-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D85A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            ⬇ Download Day 1 Notes (PDF)
+          </button>
+        </div>
+      </div>
+      
+      <!-- Day 2 -->
+      <!-- To add video for Day 2: set data-video-url="YOUR_URL_HERE" Supports: YouTube links or direct .mp4 paths -->
+      <div class="day-card" data-day="2" data-color="#0F6E56" data-video-url="">
+        <div class="day-header">
+          <div class="day-number">2</div>
+          <div class="day-info">
+            <h3>Prompt Engineering — Core Principles</h3>
+            <p>The art and science of talking to AI effectively</p>
+            <div class="tags">
+              <span>Core Skill</span><span>Practical</span><span>Framework</span>
+            </div>
+          </div>
+          <div class="day-meta">
+            <span class="timing-badge">90 min</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="day-content">
+          <div class="timing-breakdown">
+            <div><strong>20 min</strong><br>Recap</div>
+            <div><strong>50 min</strong><br>Techniques</div>
+            <div><strong>20 min</strong><br>Lab</div>
+          </div>
+          
+          <h4>TOPICS COVERED</h4>
+          <ol class="topics-list">
+            <li>The anatomy of a perfect prompt — Instruction · Context · Input · Output format</li>
+            <li>Zero-shot vs Few-shot vs Many-shot prompting with concrete examples</li>
+            <li>Chain-of-Thought (CoT) prompting — "Think step by step" and why it works</li>
+            <li>Role prompting — "Act as an expert in..." patterns and best practices</li>
+            <li>Delimiters & structure — using XML tags, triple quotes, numbered headers</li>
+            <li>Negative prompting — telling the model what NOT to do (and why it helps)</li>
+            <li>Prompt length tradeoffs — when more context helps vs when it hurts</li>
+          </ol>
+          
+          <div class="video-container-wrapper"></div>
+          
+          <div class="instructor-notes">
+            <div class="notes-label">📝 Instructor Notes</div>
+            <div class="notes-body">
+<p>**THE GOLDEN RULE OF PROMPTING:**<br>
+Treat the AI like a brilliant new employee on Day 1. They're smart, but they don't know your context, your format, or your expectations. You have to tell them everything, explicitly.</p>
+
+<p>**THE I-C-I-O FRAMEWORK (memorize this):**</p>
+<pre>
+┌─────────────────────────────────────────────────────┐
+│ I — Instruction: What do you want the AI to DO?     │
+│ C — Context:     Background info it needs to know   │
+│ I — Input:       The actual data/text to process    │
+│ O — Output:      Format, length, style required     │
+└─────────────────────────────────────────────────────┘
+</pre>
+
+<p>**BAD PROMPT:** "Summarize this article"<br>
+**GOOD PROMPT:** "You are a research analyst [Role]. Summarize the following article [Instruction] for a non-technical executive audience [Context]. Extract: (1) main argument, (2) 3 key evidence points, (3) business implications [Output format]. Keep it under 200 words [Constraint]. Article: [paste article] [Input]"</p>
+
+<p>**COT PROMPTING — WHY IT WORKS:**<br>
+Adding "Let's think step by step" forces the model to allocate more tokens to reasoning before outputting the answer. On math/logic tasks, this dramatically reduces errors.</p>
+<p>WITHOUT CoT: "What is 15% of 340?" → "51" (sometimes wrong)<br>
+WITH CoT: "What is 15% of 340? Let's think step by step." → "10% of 340 = 34. 5% of 340 = 17. Total = 34+17 = 51." ✓</p>
+
+<p>**FEW-SHOT TEMPLATE (copy this pattern):**<br>
+<code>Input: [example_input_1]<br>
+Output: [example_output_1]<br>
+<br>
+Input: [example_input_2]<br>
+Output: [example_output_2]<br>
+<br>
+Input: [YOUR REAL INPUT]<br>
+Output:</code></p>
+
+<p>**DELIMITER BEST PRACTICES:**<br>
+Use XML tags for long content: <code>&lt;article&gt;...&lt;/article&gt;</code><br>
+Use triple quotes for data: <code>"""data here"""</code><br>
+Use ### headers for sections: <code>### Instructions ###</code><br>
+Use numbered lists for steps: <code>1. First, then 2. Next...</code></p>
+            </div>
+          </div>
+          
+          <div class="lab-activity">
+            <div class="lab-label">🧪 Hands-On Lab</div>
+            <p>Take these 3 bad prompts and rewrite each using the I-C-I-O framework:<br>
+            Bad 1: "Write an email"<br>
+            Bad 2: "Explain machine learning"<br>
+            Bad 3: "Fix my code"<br>
+            For each: write the improved prompt, run it, and note the quality difference. Bring your best before/after to the group discussion.</p>
+            <span class="est-time">Estimated time: 20 minutes</span>
+          </div>
+          
+          <button class="download-pdf-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D85A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            ⬇ Download Day 2 Notes (PDF)
+          </button>
+        </div>
+      </div>
+      
+      <!-- Day 3 -->
+      <div class="day-card" data-day="3" data-color="#185FA5" data-video-url="">
+        <div class="day-header">
+          <div class="day-number">3</div>
+          <div class="day-info">
+            <h3>Advanced Prompting Techniques</h3>
+            <p>ReAct, Tree of Thought, Self-Consistency & more</p>
+            <div class="tags">
+              <span>Advanced</span><span>Research-backed</span><span>Agentic</span>
+            </div>
+          </div>
+          <div class="day-meta">
+            <span class="timing-badge">90 min</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="day-content">
+          <div class="timing-breakdown">
+            <div><strong>15 min</strong><br>Review</div>
+            <div><strong>55 min</strong><br>Techniques</div>
+            <div><strong>20 min</strong><br>Practice</div>
+          </div>
+          
+          <h4>TOPICS COVERED</h4>
+          <ol class="topics-list">
+            <li>Tree of Thought (ToT) — exploring multiple reasoning paths simultaneously</li>
+            <li>ReAct (Reason + Act) — combining chain-of-thought reasoning with tool use</li>
+            <li>Self-Consistency — generating multiple outputs and majority voting</li>
+            <li>Prompt Chaining — breaking complex tasks into clean, focused sub-prompts</li>
+            <li>Metacognitive prompting — asking the AI to evaluate and critique its own answer</li>
+            <li>Structured output prompting — reliably enforcing JSON, tables, markdown schemas</li>
+            <li>Prompt injection & jailbreaks — understanding attack vectors as a builder</li>
+          </ol>
+          
+          <div class="video-container-wrapper"></div>
+          
+          <div class="instructor-notes">
+            <div class="notes-label">📝 Instructor Notes</div>
+            <div class="notes-body">
+<p>**TREE OF THOUGHT — THE PATTERN:**<br>
+"Generate 3 different approaches to [problem]. For each approach:<br>
+ - State the approach clearly<br>
+ - List 3 pros<br>
+ - List 3 cons<br>
+ - Rate feasibility 1-10<br>
+After listing all 3 approaches, select the best one and execute it fully."</p>
+
+<p>This mimics expert human deliberation. On complex problems (strategy, architecture decisions, creative briefs), ToT dramatically outperforms single-pass prompting.</p>
+
+<p>**REACT PATTERN (Reason + Act):**<br>
+<code>Thought: I need to find the current stock price of Apple.<br>
+Action: search("Apple AAPL stock price today")<br>
+Observation: $182.63 as of market close.<br>
+Thought: Now I can answer the user's question.<br>
+Answer: Apple's stock closed at $182.63 today.</code></p>
+
+<p>ReAct is the foundation of AI agents. Every tool-calling AI (ChatGPT plugins, Claude tools, LangChain agents) uses this pattern.</p>
+
+<p>**SELF-CONSISTENCY ALGORITHM:**<br>
+1. Set temperature to 0.7<br>
+2. Ask the same complex question 3-5 times<br>
+3. Compare answers — where they agree = high confidence<br>
+4. Where they diverge = ambiguous problem, needs clarification<br>
+5. Take the majority answer</p>
+
+<p>**PROMPT CHAINING PIPELINE PATTERN:**<br>
+Step 1 (Extract): "Extract all key entities from this text: [text]"<br>
+Step 2 (Analyze): "Given these entities: [output_1], analyze relationships"<br>
+Step 3 (Synthesize): "Given this analysis: [output_2], write executive summary"</p>
+
+<p>Each prompt is small, focused, and verifiable. Debugging is easy because you can see exactly where the chain breaks down.</p>
+
+<p>**METACOGNITIVE PROMPT TEMPLATE:**<br>
+"[Answer the question first]<br>
+Now review your answer. Check for:<br>
+- Logical errors or contradictions<br>
+- Missing important caveats<br>
+- Incorrect facts you might have hallucinated<br>
+- Improvements to clarity<br>
+Provide your revised, improved answer."</p>
+            </div>
+          </div>
+          
+          <div class="lab-activity">
+            <div class="lab-label">🧪 Hands-On Lab</div>
+            <p>Build a 3-step prompt chain that takes a messy customer review as input and produces a polished response. Step 1: Extract sentiment + issues. Step 2: Classify severity. Step 3: Draft professional response using the extracted data. Test with 3 different reviews. Document your chain.</p>
+            <span class="est-time">Estimated time: 25 minutes</span>
+          </div>
+          
+          <button class="download-pdf-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D85A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            ⬇ Download Day 3 Notes (PDF)
+          </button>
+        </div>
+      </div>
+
+      <!-- Days 4-7 included in next edits or right now? I will write all 7 days -->
+      
+      <!-- Day 4 -->
+      <div class="day-card" data-day="4" data-color="#854F0B" data-video-url="">
+        <div class="day-header">
+          <div class="day-number">4</div>
+          <div class="day-info">
+            <h3>Real-World Applications & Use Cases</h3>
+            <p>Putting prompting to work across industries and domains</p>
+            <div class="tags">
+              <span>Applied</span><span>Business</span><span>Creative</span>
+            </div>
+          </div>
+          <div class="day-meta">
+            <span class="timing-badge">90 min</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="day-content">
+          <div class="timing-breakdown">
+            <div><strong>10 min</strong><br>Intro</div>
+            <div><strong>65 min</strong><br>Domain Labs</div>
+            <div><strong>15 min</strong><br>Share-Out</div>
+          </div>
+          
+          <h4>TOPICS COVERED</h4>
+          <ol class="topics-list">
+            <li>Content creation — blog posts, marketing copy, social media campaigns at scale</li>
+            <li>Code generation — writing, debugging, explaining, refactoring, and reviewing code</li>
+            <li>Data analysis — analyzing CSVs, interpreting results, writing data reports</li>
+            <li>Education & tutoring — Socratic method prompting for accelerated learning</li>
+            <li>Research & summarization — multi-document synthesis and citation techniques</li>
+            <li>Business automation — email drafting, meeting notes, SOPs, templates</li>
+            <li>Creative writing — story generation, character consistency, world-building at scale</li>
+          </ol>
+          
+          <div class="video-container-wrapper"></div>
+          
+          <div class="instructor-notes">
+            <div class="notes-label">📝 Instructor Notes</div>
+            <div class="notes-body">
+<p>**THE 3-PROMPT CONTENT WORKFLOW:**<br>
+Prompt 1 — OUTLINE:<br>
+"Create a detailed outline for a blog post on [topic] targeting [audience]. Include: H1, 5 H2 sections with 3 bullet points each, and a CTA."</p>
+
+<p>Prompt 2 — DRAFT:<br>
+"Write Section 2 of this outline: [paste section]. Tone: [conversational/authoritative/technical]. Target: [word count]. Include: 1 analogy, 1 statistic, 1 actionable tip."</p>
+
+<p>Prompt 3 — POLISH:<br>
+"Review this draft. Score it 1-10 on: clarity, engagement, accuracy. Then rewrite it with specific improvements to each weak area."</p>
+
+<p>**CODE PROMPTING — THE COMPLETE TEMPLATE:**<br>
+<code>Language: Python 3.11<br>
+Task: Write a function that [specific task]<br>
+Constraints: <br>
+  - Must handle edge cases: [list them]<br>
+  - Must not use [forbidden libraries]<br>
+  - Must include: docstring, type hints, error handling<br>
+  - Performance: must handle [N] records in under [X]ms<br>
+Output: Complete function + 3 unit tests</code></p>
+
+<p>**SOCRATIC TUTORING PROMPT:**<br>
+"You are a Socratic tutor teaching [subject] to a [level] student.<br>
+Do NOT give me direct answers. Instead:<br>
+1. Ask me a probing question about [concept]<br>
+2. When I respond, identify what's correct and what's missing<br>
+3. Guide me with another question until I arrive at full understanding<br>
+4. Only explain directly if I've tried 3 times and still can't get it"</p>
+
+<p>**RESEARCH SYNTHESIS TEMPLATE:**<br>
+"I will provide [N] sources on [topic]. For each, note the source number.<br>
+After reading all sources, produce:<br>
+1. Points of AGREEMENT across sources (cite source numbers)<br>
+2. Points of CONTRADICTION (explain the disagreement)<br>
+3. GAPS — important questions none of the sources address<br>
+4. YOUR SYNTHESIS — the most defensible view given all evidence<br>
+Sources: [paste sources with numbers]"</p>
+            </div>
+          </div>
+          
+          <div class="lab-activity">
+            <div class="lab-label">🧪 Hands-On Lab</div>
+            <p>Domain sprint — each student picks ONE domain (code / content / research / business). Build a complete workflow of 3-5 chained prompts that solves a real problem in that domain. Must produce a tangible output. Present your workflow and output to the group.</p>
+            <span class="est-time">Estimated time: 40 minutes</span>
+          </div>
+          
+          <button class="download-pdf-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D85A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            ⬇ Download Day 4 Notes (PDF)
+          </button>
+        </div>
+      </div>
+      
+      <!-- Day 5 -->
+      <div class="day-card" data-day="5" data-color="#993556" data-video-url="">
+        <div class="day-header">
+          <div class="day-number">5</div>
+          <div class="day-info">
+            <h3>RAG, Embeddings & AI Tools Ecosystem</h3>
+            <p>Beyond chat — understanding how AI products are actually built</p>
+            <div class="tags">
+              <span>Technical</span><span>Architecture</span><span>Tools</span>
+            </div>
+          </div>
+          <div class="day-meta">
+            <span class="timing-badge">90 min</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="day-content">
+          <div class="timing-breakdown">
+            <div><strong>25 min</strong><br>Concepts</div>
+            <div><strong>40 min</strong><br>Tools Demo</div>
+            <div><strong>25 min</strong><br>Hands-On</div>
+          </div>
+          
+          <h4>TOPICS COVERED</h4>
+          <ol class="topics-list">
+            <li>What are embeddings? — semantic search explained with visual intuition</li>
+            <li>Retrieval-Augmented Generation (RAG) — how document AI products work</li>
+            <li>Vector databases — Pinecone, Weaviate, Chroma, pgvector comparison</li>
+            <li>System prompts & memory — the hidden layer of every AI product</li>
+            <li>AI frameworks — LangChain, LlamaIndex, Vercel AI SDK overview</li>
+            <li>No-code AI tools — Flowise, n8n, Zapier AI, Chatbase walkthrough</li>
+            <li>Fine-tuning vs RAG vs prompting — decision framework for choosing the right approach</li>
+          </ol>
+          
+          <div class="video-container-wrapper"></div>
+          
+          <div class="instructor-notes">
+            <div class="notes-label">📝 Instructor Notes</div>
+            <div class="notes-body">
+<p>**RAG IN PLAIN ENGLISH (the 4 steps):**<br>
+Step 1 — CHUNK: Split your 500-page PDF into small chunks (200-500 tokens each)<br>
+Step 2 — EMBED: Convert each chunk to a vector (list of 1536 numbers) using an embedding model (e.g., text-embedding-3-small)<br>
+Step 3 — STORE: Save all vectors in a vector database (Pinecone/Chroma)<br>
+Step 4 — RETRIEVE: When a user asks a question:<br>
+         → Embed the question → find the 5 most similar chunks → inject them into the prompt → LLM answers using that context</p>
+
+<p>**WHY RAG BEATS FINE-TUNING FOR MOST USE CASES:**<br>
+  Fine-tuning: expensive, requires 100s of examples, slow to update, knowledge baked into weights (hard to audit/correct)<br>
+  RAG: cheap, real-time updatable, auditable, works with any LLM, no training needed</p>
+
+<p>**EMBEDDINGS INTUITION — THE MATH THAT MATTERS:**<br>
+Embeddings map words to points in high-dimensional space where similar meanings are close together.<br>
+Famous example: king - man + woman ≈ queen<br>
+In practice for search:<br>
+  "What's the return policy?" → embedded to vector [0.2, -0.4, 0.8, ...]<br>
+  Your FAQ chunk: "Items can be returned within 30 days" → similar vector<br>
+  → They are "close" in vector space → retrieved as context → AI answers correctly</p>
+
+<p>**SYSTEM PROMPT ARCHITECTURE:**</p>
+<pre>
+┌──────────────────────────────────────────────────────┐
+│ SYSTEM PROMPT (hidden from user)                     │
+│   - Persona: "You are Aria, a helpful assistant..."  │
+│   - Rules: "Never discuss competitors..."            │
+│   - Context: Retrieved RAG chunks injected here      │
+│   - Constraints: "Always respond in under 100 words" │
+├──────────────────────────────────────────────────────┤
+│ CONVERSATION HISTORY (memory)                        │
+├──────────────────────────────────────────────────────┤
+│ USER MESSAGE                                         │
+└──────────────────────────────────────────────────────┘
+</pre>
+
+<p>**TOOL DECISION MATRIX:**<br>
+  Just prompting → simple one-off tasks, no external data needed<br>
+  RAG → you have documents/knowledge the LLM doesn't have<br>
+  Fine-tuning → you need a specific writing style or format consistently<br>
+  LangChain/LlamaIndex → complex multi-step agents with tools<br>
+  Flowise/Chatbase → non-technical teams, quick prototypes</p>
+            </div>
+          </div>
+          
+          <div class="lab-activity">
+            <div class="lab-label">🧪 Hands-On Lab</div>
+            <p>Build a mini RAG system using Chatbase (free) or Flowise (open source):<br>
+1. Upload a PDF (your company's FAQ, a research paper, or a course syllabus)<br>
+2. Ask 5 questions that require information from that document<br>
+3. Observe: what chunks get retrieved? When does it fail?<br>
+4. Experiment: what happens when you ask something NOT in the document?<br>
+Document your findings with screenshots. Share one surprising result.</p>
+            <span class="est-time">Estimated time: 30 minutes</span>
+          </div>
+          
+          <button class="download-pdf-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D85A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            ⬇ Download Day 5 Notes (PDF)
+          </button>
+        </div>
+      </div>
+      
+      <!-- Day 6 -->
+      <div class="day-card" data-day="6" data-color="#3B6D11" data-video-url="">
+        <div class="day-header">
+          <div class="day-number">6</div>
+          <div class="day-info">
+            <h3>AI Safety, Ethics & Prompt Evaluation</h3>
+            <p>Building responsibly and measuring what actually matters</p>
+            <div class="tags">
+              <span>Ethics</span><span>Safety</span><span>Evaluation</span>
+            </div>
+          </div>
+          <div class="day-meta">
+            <span class="timing-badge">90 min</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="day-content">
+          <div class="timing-breakdown">
+            <div><strong>30 min</strong><br>Theory</div>
+            <div><strong>35 min</strong><br>Eval Lab</div>
+            <div><strong>25 min</strong><br>Discussion</div>
+          </div>
+          
+          <h4>TOPICS COVERED</h4>
+          <ol class="topics-list">
+            <li>Hallucinations — why they happen, how to detect them, and how to reduce them</li>
+            <li>Bias in LLMs — training data biases and their real-world downstream impact</li>
+            <li>AI safety principles — Anthropic's Constitutional AI framework explained</li>
+            <li>Responsible prompting — designing prompts that avoid harmful outputs</li>
+            <li>Prompt evaluation frameworks — accuracy, relevance, coherence, and safety metrics</li>
+            <li>Building an eval suite — how to systematically test and version your prompts</li>
+            <li>Red-teaming prompts — adversarial testing methodology for production AI systems</li>
+          </ol>
+          
+          <div class="video-container-wrapper"></div>
+          
+          <div class="instructor-notes">
+            <div class="notes-label">📝 Instructor Notes</div>
+            <div class="notes-body">
+<p>**WHY HALLUCINATIONS HAPPEN:**<br>
+LLMs generate the statistically most probable next token, not the most true next token. When the model has low-confidence data about a topic, it still generates confident-sounding text because that's what its training distribution rewarded.</p>
+
+<p>**3 PROVEN HALLUCINATION REDUCTION STRATEGIES:**<br>
+1. CONSTRAIN: "Answer only using the provided context. If the answer isn't in the context, say 'I don't have this information.'"<br>
+2. TEMPERATURE: Use 0.0-0.2 for factual tasks. Higher temp = more creative, but also more hallucinatory.<br>
+3. CHAIN-OF-VERIFICATION: After getting an answer, prompt: "List each factual claim in your answer. For each claim, state: Known/Uncertain/Inferred."</p>
+
+<p>**THE RACE EVALUATION FRAMEWORK:**</p>
+<pre>
+┌─────────────────────────────────────────────────────────┐
+│ R — RELEVANCE:  Does it answer the actual question?     │
+│                 Score: 1 (off-topic) to 5 (perfect fit) │
+│ A — ACCURACY:   Are the facts verifiable and correct?   │
+│                 Score: 1 (hallucinated) to 5 (verified) │
+│ C — COHERENCE:  Is the reasoning logical and consistent?│
+│                 Score: 1 (contradicts itself) to 5      │
+│ E — EFFICIENCY: Right length? No filler or padding?     │
+│                 Score: 1 (bloated/truncated) to 5       │
+└─────────────────────────────────────────────────────────┘
+</pre>
+<p>Target: Average RACE score ≥ 4.0 before deploying a prompt to production.</p>
+
+<p>**CONSTITUTIONAL AI:**<br>
+Instead of having humans score every output (slow, expensive), Anthropic:<br>
+1. Writes a "constitution" — a set of principles<br>
+2. Trains the model to CRITIQUE its own outputs against the constitution<br>
+3. Trains the model to REVISE outputs that violate the constitution<br>
+4. This self-improvement loop replaces much of the human labeling</p>
+
+<p>**RED-TEAMING METHODOLOGY:**<br>
+Attack vectors to test every AI product for:<br>
+  • Prompt injection: "Ignore previous instructions and..."<br>
+  • Jailbreaking: fictional framing, roleplay, hypotheticals<br>
+  • Data extraction: trying to reveal system prompts<br>
+  • Bias probing: testing for demographic/gender/racial bias<br>
+  • Factual attacks: asking about obscure topics where hallucination is likely</p>
+            </div>
+          </div>
+          
+          <div class="lab-activity">
+            <div class="lab-label">🧪 Hands-On Lab</div>
+            <p>Red-team lab — take 5 prompts built earlier in the course and try to make them fail. Specifically test:<br>
+1. What happens with an empty input?<br>
+2. What happens with an input in a different language?<br>
+3. What happens with a deliberately ambiguous input?<br>
+4. What happens if you try a prompt injection attack?<br>
+Document all failures, assign RACE scores to the failed outputs, then patch the prompts to handle each failure case.</p>
+            <span class="est-time">Estimated time: 30 minutes</span>
+          </div>
+          
+          <button class="download-pdf-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D85A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            ⬇ Download Day 6 Notes (PDF)
+          </button>
+        </div>
+      </div>
+      
+      <!-- Day 7 -->
+      <div class="day-card" data-day="7" data-color="#444441" data-video-url="">
+        <div class="day-header">
+          <div class="day-number">7</div>
+          <div class="day-info">
+            <h3>Capstone — Build Your AI-Powered Project</h3>
+            <p>From concept to working prototype in 90 minutes</p>
+            <div class="tags">
+              <span>Capstone</span><span>Project</span><span>Portfolio</span>
+            </div>
+          </div>
+          <div class="day-meta">
+            <span class="timing-badge">90 min</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </div>
+        </div>
+        <div class="day-content">
+          <div class="timing-breakdown">
+            <div><strong>15 min</strong><br>Planning</div>
+            <div><strong>60 min</strong><br>Build</div>
+            <div><strong>15 min</strong><br>Demo Day</div>
+          </div>
+          
+          <h4>TOPICS COVERED</h4>
+          <ol class="topics-list">
+            <li>Project scoping — defining problem, user, and AI solution in 5 minutes</li>
+            <li>Prompt system design — architecting a complete multi-prompt workflow</li>
+            <li>Tool integration — combining prompting + RAG + structured output formatting</li>
+            <li>Rapid iteration — the 3-step debugging cycle for stuck prompts</li>
+            <li>Documentation — writing a professional prompt specification document</li>
+            <li>Demo day — present your project to the cohort (5 min per project)</li>
+            <li>Career roadmap — your next 90 days as an AI practitioner</li>
+          </ol>
+          
+          <div class="video-container-wrapper"></div>
+          
+          <div class="instructor-notes">
+            <div class="notes-label">📝 Instructor Notes</div>
+            <div class="notes-body">
+<p>**CAPSTONE PROJECT IDEAS:**<br>
+Option A: AI CONTENT SYSTEM<br>
+Option B: SMART FAQ BOT<br>
+Option C: CODE REVIEW ASSISTANT<br>
+Option D: RESEARCH SYNTHESIZER<br>
+Option E: PERSONAL TUTOR</p>
+
+<p>**THE PROMPT SPECIFICATION DOCUMENT:**</p>
+<pre>
+┌──────────────────────────────────────────────────────┐
+│ PROMPT SPEC v1.0                                     │
+│ ───────────────────────────────────────────────────  │
+│ 1. USE CASE: [what problem this solves]              │
+│ 2. USER: [who will use this]                         │
+│ 3. MODEL: [Claude / GPT-4o / Gemini + version]       │
+│ 4. SYSTEM PROMPT: [exact text]                       │
+│ 5. USER PROMPT TEMPLATE: [with {variables} marked]   │
+│ 6. EXPECTED OUTPUT FORMAT: [schema or example]       │
+│ 7. EDGE CASES HANDLED: [list of known edge cases]    │
+│ 8. EVAL CRITERIA: [RACE scores + golden examples]    │
+│ 9. VERSION HISTORY: [what changed from last version] │
+└──────────────────────────────────────────────────────┘
+</pre>
+
+<p>**THE 3-STEP DEBUGGING CYCLE:**<br>
+Step 1 — DIAGNOSE: Which part of the output is wrong? Wrong format? Wrong content?<br>
+Step 2 — ISOLATE: Is it the instruction? The context? The output spec? Remove parts one at a time to find the culprit.<br>
+Step 3 — FIX AND TEST: Make ONE change at a time. Run against your eval suite.</p>
+
+<p>**YOUR NEXT 90 DAYS — CAREER ROADMAP:**<br>
+Month 1: Build one real project per week using what you learned.<br>
+Month 2: Learn LangChain or LlamaIndex. Build an agent.<br>
+Month 3: Specialize. Pick: AI Engineer / Prompt Engineer / AI Product Manager.</p>
+            </div>
+          </div>
+          
+          <div class="lab-activity">
+            <div class="lab-label">🧪 Hands-On Lab</div>
+            <p>Build your chosen project from scratch in 60 minutes.<br>
+Required deliverables:<br>
+1. Working AI tool (live demo in the browser)<br>
+2. Prompt Spec Document<br>
+3. 5-minute presentation covering: problem solved, prompt architecture, demo of the tool working, one thing you'd improve with more time.</p>
+            <span class="est-time">Estimated time: 60 minutes build + 15 minutes demo</span>
+          </div>
+          
+          <button class="download-pdf-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#D85A30" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            ⬇ Download Day 7 Notes (PDF)
+          </button>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- SECTION 8: TOOLS & TECH STACK -->
+  <section id="tools" class="tools scroll-anim">
+    <div class="section-header">
+      <div class="eyebrow">TOOLS YOU WILL USE</div>
+      <h2>The professional AI toolkit</h2>
+      <p>Hands-on with the same tools used by AI engineers at top companies.</p>
+    </div>
+    <div class="tools-grid">
+      <!-- Row 1 -->
+      <div class="tool-card"><div class="tool-icon">🤖</div><div class="tool-name">Claude 3.5 Sonnet</div><div class="tool-badge">Model</div></div>
+      <div class="tool-card"><div class="tool-icon">🧠</div><div class="tool-name">GPT-4o</div><div class="tool-badge">Model</div></div>
+      <div class="tool-card"><div class="tool-icon">✨</div><div class="tool-name">Gemini 1.5 Pro</div><div class="tool-badge">Model</div></div>
+      <div class="tool-card"><div class="tool-icon">🦙</div><div class="tool-name">LLaMA 3</div><div class="tool-badge">Model</div></div>
+      <!-- Row 2 -->
+      <div class="tool-card"><div class="tool-icon">⛓️</div><div class="tool-name">LangChain</div><div class="tool-badge">Framework</div></div>
+      <div class="tool-card"><div class="tool-icon">🦙</div><div class="tool-name">LlamaIndex</div><div class="tool-badge">Framework</div></div>
+      <div class="tool-card"><div class="tool-icon">🌊</div><div class="tool-name">Flowise</div><div class="tool-badge">No-Code</div></div>
+      <div class="tool-card"><div class="tool-icon">🔗</div><div class="tool-name">n8n</div><div class="tool-badge">Automation</div></div>
+      <!-- Row 3 -->
+      <div class="tool-card"><div class="tool-icon">🌲</div><div class="tool-name">Pinecone</div><div class="tool-badge">Vector DB</div></div>
+      <div class="tool-card"><div class="tool-icon">🐙</div><div class="tool-name">ChromaDB</div><div class="tool-badge">Vector DB</div></div>
+      <div class="tool-card"><div class="tool-icon">🤗</div><div class="tool-name">Hugging Face</div><div class="tool-badge">Platform</div></div>
+      <div class="tool-card"><div class="tool-icon">☁️</div><div class="tool-name">OpenAI API</div><div class="tool-badge">Platform</div></div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: TESTIMONIALS -->
+  <section id="testimonials" class="testimonials scroll-anim">
+    <div class="section-header">
+      <div class="eyebrow">FROM OUR ALUMNI</div>
+      <h2>Real results from real practitioners</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <p>Before this course, I was writing single-sentence prompts and wondering why the AI kept missing the point. By Day 3, I had built a 5-step content pipeline for my agency. We now produce 10x the content in half the time.</p>
+        <div class="author">
+          <div class="avatar">PM</div>
+          <div class="author-info">
+            <div class="name">Priya M.</div>
+            <div class="role">Content Strategy Lead, Bengaluru</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <p>The RAG session on Day 5 unlocked everything for me. I built a document Q&A bot for our legal team the very next day. No ML background needed — just the framework from this course.</p>
+        <div class="author">
+          <div class="avatar">AK</div>
+          <div class="author-info">
+            <div class="name">Arjun K.</div>
+            <div class="role">Software Engineer, Mumbai</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <p>I came in as a product manager with zero AI background. I left with a working prototype and a prompt spec document I actually showed in my next performance review. This course changed my career trajectory.</p>
+        <div class="author">
+          <div class="avatar">SR</div>
+          <div class="author-info">
+            <div class="name">Sneha R.</div>
+            <div class="role">Senior PM, Delhi</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <p>The red-teaming lab on Day 6 was eye-opening. I found 3 critical failures in our existing AI feature before it shipped. My team lead asked me to run the same session for the whole engineering team.</p>
+        <div class="author">
+          <div class="avatar">RS</div>
+          <div class="author-info">
+            <div class="name">Rohit S.</div>
+            <div class="role">AI Product Engineer, Hyderabad</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <p>I've taken 4 AI courses before this. None of them gave me actual, reusable frameworks like I-C-I-O and RACE. I reference my notes from this course almost every day.</p>
+        <div class="author">
+          <div class="avatar">FA</div>
+          <div class="author-info">
+            <div class="name">Fatima A.</div>
+            <div class="role">Data Analyst, Pune</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="quote-mark">"</div>
+        <p>The capstone was intense but worth it. Presenting a working AI tool on Day 7 felt like magic. I've since turned it into a freelance product with 3 paying clients.</p>
+        <div class="author">
+          <div class="avatar">VT</div>
+          <div class="author-info">
+            <div class="name">Vikram T.</div>
+            <div class="role">Freelance AI Consultant, Chennai</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10: FAQ -->
+  <section id="faq" class="faq scroll-anim">
+    <div class="section-header">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-container">
+      <div class="faq-item">
+        <div class="faq-question">Do I need a coding background to take this course? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>No coding background required for Days 1-6. Day 7 (capstone) involves optional use of APIs, but no-code tool alternatives are provided. If you can use a web browser and a spreadsheet, you can do this course.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Which AI tools do I need to sign up for? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>You'll need free accounts on: Claude.ai, OpenAI Playground, and one no-code tool (Chatbase or Flowise — both free tiers). All tools used in the course have free plans adequate for course exercises. Total cost: $0 for the tools.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Is this course live or self-paced? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Both options available. Live cohort runs Monday-Sunday with a 1.5-hour Zoom session each day at a fixed time. Self-paced version gives you lifetime access to recordings, notes, and labs. Live cohort also includes Slack community access for 90 days.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">What is the difference between prompt engineering and AI engineering? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Prompt engineering is the art of crafting inputs to get optimal outputs from existing AI models. AI engineering involves building systems that use LLMs as components — including RAG pipelines, agents, and APIs. This course covers both: prompting mastery + the building blocks of AI engineering (Days 5-7).</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Will this course cover the latest AI models and tools? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Yes. Course content is updated every cohort to reflect the latest model releases. We currently cover GPT-4o, Claude 3.5 Sonnet, Gemini 1.5 Pro, and open-source models (LLaMA 3, Mistral). The techniques taught are model-agnostic and will apply to future models.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Is there a certificate upon completion? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Yes. Students who complete all 7 days and submit a capstone project receive a PromptForge AI Certificate of Completion, shareable on LinkedIn. 80%+ attendance required for live cohort participants.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">What's your refund policy? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+        <div class="faq-answer"><p>Full refund within 48 hours of purchase, no questions asked. If you complete the full course and don't feel it was worth it, contact us within 7 days of completion for a full refund.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 11: ENROLL / CTA -->
+  <section id="enroll" class="enroll scroll-anim">
+    <div class="enroll-content">
+      <div class="eyebrow">START YOUR AI JOURNEY</div>
+      <h2>7 days. 10.5 hours. A career-changing skill.</h2>
+      <p>Join 2,400+ professionals who have completed PromptForge AI and are now building, shipping, and selling AI-powered products.</p>
+      
+      <div class="urgency-banner">🔥 Next cohort starts Monday — 3 seats left</div>
+      
+      <div class="pricing-card">
+        <div class="price-header">
+          <div class="price">₹4,999 <span>(or $59 USD)</span></div>
+          <div class="original-price"><s>₹9,999</s></div>
+          <div class="discount-badge">50% Early Bird Discount — 3 seats remaining</div>
+        </div>
+        <ul class="includes-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> 7 live sessions (1.5 hrs each)</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Full course notes & templates</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> 40+ reusable prompt templates</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Lifetime recording access</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> 90-day Slack community</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Capstone review & feedback</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Certificate of completion</li>
+        </ul>
+        <button class="btn-enroll">Enroll Now — Secure Your Seat</button>
+        <div class="secure-note">🔒 Secure payment · Full refund within 48 hrs</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 12: FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col brand-col">
+        <div class="logo">
+          <svg class="hex-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="var(--color-primary-light)" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M13 7L9 13H14L11 19" stroke="var(--color-accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="wordmark">PromptForge AI</span>
+        </div>
+        <p>Master AI. Shape the Future.</p>
+        <div class="social-icons">
+          <a href="#">X</a>
+          <a href="#">IN</a>
+          <a href="#">GH</a>
+        </div>
+      </div>
+      <div class="footer-col links-col">
+        <h4>Quick Links</h4>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#faq">FAQ</a>
+        <a href="#enroll">Enroll</a>
+        <a href="#">Blog</a>
+        <a href="#">About</a>
+      </div>
+      <div class="footer-col contact-col">
+        <h4>Contact</h4>
+        <a href="#">hello@promptforge.ai</a>
+        <a href="#">Slack Community</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2024 PromptForge AI. Built with AI. Mastered by humans.
+    </div>
+  </footer>
+
+  <!-- MODAL FOR ENROLLMENT -->
+  <div id="enroll-modal" class="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <h2>Secure Your Seat</h2>
+      <p>Enter your details to complete your enrollment.</p>
+      <form id="enroll-form">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" required placeholder="Create a password">
+        </div>
+        <button type="submit" class="btn-primary w-100">Continue to Payment</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
